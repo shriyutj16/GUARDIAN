@@ -1,20 +1,27 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+GuardianSafe🛡️
+   GuardianSafe is a web-based project that uses AI to provide smart safety-related insights and      assistance.
+   This project was built as a practical implementation of AI integration in a modern web             application.
 
-# Run and deploy your AI Studio app
+Live Website:
+   https://guardian-kohl-two.vercel.app/
 
-This contains everything you need to run your app locally.
+What this project does:
 
-View your app in AI Studio: https://ai.studio/apps/drive/1vtXOGo8USu6mih_H1hRtVlWD-v36nfPV
+   -Uses Google Gemini AI to generate intelligent responses
+   -Provides a clean and simple user interface
+   -Demonstrates real-world AI usage in a frontend project
+   -Fully deployed and accessible online
 
-## Run Locally
+Tech Used:
+   -React + TypeScript
+   -Vite
+   -Google Gemini API
+   -Vercel (for deployment)
 
-**Prerequisites:**  Node.js
-
-
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+Deployment:
+   The project is deployed on Vercel.
+   Environment variables are managed securely through Vercel settings.
+   
+Purpose:
+   This project was created for learning, experimentation, and hackathon/college use.
+   It helped me understand AI integration, deployment, and real-world debugging.
