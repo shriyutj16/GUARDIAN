@@ -1,0 +1,9 @@
+{
+  "name": "GuardianSafe AI",
+  "description": "An advanced women's security application featuring AI-powered voice SOS, real-time location sharing, safety route planning, and emergency response tools.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
